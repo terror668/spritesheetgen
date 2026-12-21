@@ -3,6 +3,7 @@
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
 [![npm](https://img.shields.io/npm/v/@spritesheetgen/cli?label=%40spritesheetgen%2Fcli)](https://www.npmjs.com/package/@spritesheetgen/cli)
+[![Glama MCP server](https://glama.ai/mcp/servers/terror668/spritesheetgen/badges/score.svg)](https://glama.ai/mcp/servers/terror668/spritesheetgen)
 
 AI sprite sheet generator for 2D games, as an **MCP server** and a **CLI**. Describe a character, animate it (walk, run, idle, attack, jump), and get engine-ready files in your project folder: a sprite sheet PNG, a TexturePacker JSON atlas, a Godot 4 `SpriteFrames` resource, single frames and a GIF preview.
 
@@ -136,6 +137,17 @@ A `Dockerfile` runs the MCP server over stdio. Mount your project at `/work`, wh
 docker build -t spritesheetgen .
 docker run -i --rm -e SPRITESHEETGEN_API_KEY -v "$PWD:/work" --user "$(id -u):$(id -g)" spritesheetgen
 ```
+
+## Try it on Glama
+
+You can explore the [SpriteSheetGen MCP server on Glama](https://glama.ai/mcp/servers/terror668/spritesheetgen) before installing it locally:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+<a href="https://glama.ai/mcp/servers/terror668/spritesheetgen">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/terror668/spritesheetgen/badge" alt="SpriteSheetGen MCP server" />
+</a>
 
 ## About this repository
 
