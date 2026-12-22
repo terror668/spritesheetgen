@@ -5,6 +5,8 @@
 [![npm](https://img.shields.io/npm/v/@spritesheetgen/cli?label=%40spritesheetgen%2Fcli)](https://www.npmjs.com/package/@spritesheetgen/cli)
 [![Glama MCP server](https://glama.ai/mcp/servers/terror668/spritesheetgen/badges/score.svg)](https://glama.ai/mcp/servers/terror668/spritesheetgen)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-terror668-spritesheetgen-034ef606/badge.svg)](https://www.tensorblock.co/mcp/servers/github-terror668-spritesheetgen-034ef606)
+
 AI sprite sheet generator for 2D games, as an **MCP server** and a **CLI**. Describe a character, animate it (walk, run, idle, attack, jump), and get engine-ready files in your project folder: a sprite sheet PNG, a TexturePacker JSON atlas, a Godot 4 `SpriteFrames` resource, single frames and a GIF preview.
 
 **Product: [spritesheetgen.com](https://spritesheetgen.com/)** · **Docs: [terror668.github.io/spritesheetgen](https://terror668.github.io/spritesheetgen/)**

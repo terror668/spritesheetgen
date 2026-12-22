@@ -4,6 +4,8 @@
 
 [![npm](https://img.shields.io/npm/v/@spritesheetgen/cli?label=%40spritesheetgen%2Fcli)](https://www.npmjs.com/package/@spritesheetgen/cli)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-terror668-spritesheetgen-034ef606/badge.svg)](https://www.tensorblock.co/mcp/servers/github-terror668-spritesheetgen-034ef606)
+
 为 2D 游戏生成精灵图的 AI 工具，提供 **MCP 服务**和**命令行**。描述一个角色，让它动起来（走、跑、待机、攻击、跳），引擎可直接用的文件就会放进你的项目文件夹：精灵图 PNG、TexturePacker JSON 图集、Godot 4 `SpriteFrames` 资源、单帧图片和 GIF 预览。
 
 **产品：[spritesheetgen.com](https://spritesheetgen.com/zh/)** · **文档：[terror668.github.io/spritesheetgen/zh](https://terror668.github.io/spritesheetgen/zh/)**

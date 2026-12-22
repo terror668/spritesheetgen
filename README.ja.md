@@ -4,6 +4,8 @@
 
 [![npm](https://img.shields.io/npm/v/@spritesheetgen/cli?label=%40spritesheetgen%2Fcli)](https://www.npmjs.com/package/@spritesheetgen/cli)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-terror668-spritesheetgen-034ef606/badge.svg)](https://www.tensorblock.co/mcp/servers/github-terror668-spritesheetgen-034ef606)
+
 2D ゲーム用スプライトシートを作る AI ツールです。**MCP サーバー**と **CLI** で使えます。キャラクターを説明して動かす（歩く・走る・待機・攻撃・ジャンプ）と、エンジンでそのまま使えるファイルがプロジェクトのフォルダに入ります：スプライトシート PNG、TexturePacker JSON アトラス、Godot 4 の `SpriteFrames` リソース、単体フレーム、GIF プレビュー。
 
 **製品：[spritesheetgen.com](https://spritesheetgen.com/ja/)** · **ドキュメント：[terror668.github.io/spritesheetgen/ja](https://terror668.github.io/spritesheetgen/ja/)**
