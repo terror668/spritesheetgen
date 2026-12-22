@@ -4,6 +4,8 @@
 
 [![npm](https://img.shields.io/npm/v/@spritesheetgen/cli?label=%40spritesheetgen%2Fcli)](https://www.npmjs.com/package/@spritesheetgen/cli)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-terror668-spritesheetgen-034ef606/badge.svg)](https://www.tensorblock.co/mcp/servers/github-terror668-spritesheetgen-034ef606)
+
 2D 게임용 스프라이트 시트를 만드는 AI 도구로, **MCP 서버**와 **CLI**로 쓸 수 있습니다. 캐릭터를 설명하고 움직이게 하면(걷기, 달리기, 대기, 공격, 점프) 엔진에서 바로 쓸 수 있는 파일이 프로젝트 폴더에 들어갑니다: 스프라이트 시트 PNG, TexturePacker JSON 아틀라스, Godot 4 `SpriteFrames` 리소스, 낱장 프레임, GIF 미리 보기.
 
 **제품: [spritesheetgen.com](https://spritesheetgen.com/ko/)** · **문서: [terror668.github.io/spritesheetgen/ko](https://terror668.github.io/spritesheetgen/ko/)**
